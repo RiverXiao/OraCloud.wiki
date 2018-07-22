@@ -27,4 +27,20 @@
 ## Java
 ## Web
 ### Html
-### Javascript
+### Javascript  
+
+# Python
+## Django
+[Django Documentation 1.11](https://docs.djangoproject.com/en/1.11/)  
+[Django REST framework](http://www.django-rest-framework.org)  
+[常用模板标签及过滤器](http://www.cnblogs.com/guanfuchang/p/6491905.html)  
+[模板包含和继承](http://www.cnblogs.com/guanfuchang/p/6496605.html)  
+[admin基本配置](http://www.cnblogs.com/guanfuchang/p/6496760.html)  
+[Form篇](http://www.cnblogs.com/guanfuchang/p/6496803.html)
+[模型类的定义](http://www.cnblogs.com/guanfuchang/p/6441592.html)  
+[数据库同步技巧](http://www.cnblogs.com/guanfuchang/p/6442980.html)  
+[ORM常用操作](http://www.cnblogs.com/guanfuchang/p/6443311.html)  
+[QuerySet常用的API](http://www.cnblogs.com/guanfuchang/p/6445745.html)  
+[多表关联查询](http://www.cnblogs.com/guanfuchang/p/6486698.html)  
+[聚集查询和分组查询](http://www.cnblogs.com/guanfuchang/p/6491162.html)  
+[使用原生sql](http://www.cnblogs.com/guanfuchang/p/6491625.html)  
