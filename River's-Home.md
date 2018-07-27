@@ -22,6 +22,8 @@
 # Linux
 ## Basic commands
 ## Processes
+## Huge Page  
+[Linux 大页面使用与实现简介](https://www.ibm.com/developerworks/cn/linux/l-cn-hugetlb/)
 
 # J2EE
 ## Java
