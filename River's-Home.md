@@ -12,7 +12,7 @@
 * Kibana
 # Oracle Database
 ## Clusterware
-
+[Relinking 12.2 Oracle Grid Infrastructure for a Cluster Binaries]
 ## RAC database
 
 # Oracle Exadata
