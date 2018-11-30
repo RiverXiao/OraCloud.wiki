@@ -1,6 +1,7 @@
 # Oracle Cloud
 ## ELK
 * Logstash  
+
   [Getting Started with Logstash](https://www.elastic.co/webinars/getting-started-logstash?baymax=rtp&elektra=products&iesrc=ctr)  
   [Logstash config file详解](https://github.com/RiverXiao/OraCloud/wiki/Logstash-config-file%E8%AF%A6%E8%A7%A3)  
   [Logstash 最佳实践](https://doc.yonyoucloud.com/doc/logstash-best-practice-cn/index.html)
@@ -11,11 +12,16 @@
 * Kibana
 # Oracle Database
 ## Clusterware
+
 ## RAC database
 
 # Oracle Exadata
 ## Introduction
+[Exadata Database Machine Documentation](https://docs.oracle.com/en/engineered-systems/exadata-database-machine/index.html)
+
+[Mixing UDP and RDS on an Exadata](https://jongsma.wordpress.com/2012/08/08/mixing-udp-and-rds-on-an-exadata/)
 ## Deployment
+[OEDA - Oracle Exadata Deployment Assistant](https://docs.oracle.com/en/engineered-systems/exadata-database-machine/dbmin/exadata-deployment-assistant.html#GUID-E19556E8-47A9-4505-8893-EF0C43AE2E03)
 
 # Public Cloud
 
