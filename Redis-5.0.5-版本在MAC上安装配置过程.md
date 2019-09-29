@@ -91,7 +91,7 @@ Redis 源码 [Redis Github](https://github.com/antirez/redis)
       501 13627     1   0  3:22PM ??         0:00.08 /Users/junhexiao/redis/redis-5.0.5/src/redis-server 127.0.0.1:7005 [cluster] 
     
     [Sun Sep 29 15:23:56][junhexiao@junhxiao-mac:~/redis/redis-5.0.5/src][0] 
-    $ ~/redis/redis-5.0.5/src/redis-server ~/redis/redis-cluster-conf/7000/redis.conf
+    $ ~/redis/redis-5.0.5/src/redis-cli --cluster create 127.0.0.1:7000 127.0.0.1:7001 127.0.0.1:7002 127.0.0.1:7003 127.0.0.1:7004 127.0.0.1:7005 --cluster-replicas 1
 
 Connect the cluster, notice that the "-c" should be added for the cluster, otherwise  you will hit：
 127.0.0.1:7000> get xiao
